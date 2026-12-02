@@ -6,9 +6,9 @@ You are in the **QS Lab EBI package** — the **public** delivery surface of the
 
 **This repository holds only the client-facing tools and the strategies given to students.**
 
-**Course content does not live here. It lives in `qsl-product/EBI Coursecontent/`** — a private repository, so drafts and unfinished units are not public while they are being made. This repository is public: everything pushed to it is visible immediately.
+**Course content does not live here. It lives in `qsl-hq/course/`** (Marco, 13 November 2026, ME-36) — a private repository, so drafts and unfinished units are not public while they are being made. This repository is public: everything pushed to it is visible immediately.
 
-**If you were pointed here to build or brainstorm course material, you are in the wrong repository.** Go to `qsl-product/EBI Coursecontent/`, and start at the Course Builder workbench in the HQ Control Room (`qsl-hq/course-builder-v11/README.md`), which is the system that produces course content. **The Arizona system is parked** (Marco, 18 August 2026) and is reference only; the pointer here named it as canonical until 25 August 2026.
+**If you were pointed here to build or brainstorm course material, you are in the wrong repository.** Go to `qsl-hq/course/`, and start at `qsl-hq/course/builder/README.md`, the Course Builder workbench in the HQ Control Room, which is the system that produces course content. **The Arizona system is parked** (Marco, 18 August 2026) and is reference only; the pointer here named it as canonical until 25 August 2026.
 
 | Zone | What it is | Rules |
 |---|---|---|

@@ -4,21 +4,23 @@
 
 ## Live
 
-| ID | Name | Type | Course unit | Package version | Code fingerprint |
+| ID | Name | Type | Course module | Package version | Code fingerprint |
 |---|---|---|---|---|---|
-| `BEN-SPY` | SPY Buy and Hold Benchmark | Benchmark | Evidence-Based Investing for Everyone · Unit 2 | 1.3.0 | `acaec7d77c09` |
+| `BEN-SPY` | SPY Buy and Hold Benchmark | Benchmark | Buy-and-Hold and Asset Allocation | 1.3.0 | `acaec7d77c09` |
 
 ## Planned
 
-| ID | Name | Type | Course unit |
+| ID | Name | Type | Course module |
 |---|---|---|---|
-| `BEN-6040` | 60/40 Benchmark | Benchmark | Evidence-Based Investing for Everyone · Unit 5 |
-| `S-DM1` | Dual Momentum V1 | Single strategy | Evidence-Based Investing for Everyone · Unit 9 |
+| `BEN-6040` | 60/40 Benchmark | Benchmark | Buy-and-Hold and Asset Allocation |
+| `S-DM1` | Dual Momentum V1 | Single strategy | Momentum and Rotation |
 
 ## Retired
 
 | ID | Note |
 |---|---|
 | `SPY-BEN1` | Renamed to `BEN-SPY` in v1.3.0 (naming convention adoption). Same strategy; IDs are never reused. |
+
+Course modules are named as in the syllabus of record, `qsl-hq/course/syllabus/SYLLABUS.md` (version 12.12); the 27-unit numbering is retired.
 
 Maintenance rule: this file is updated in the same commit as any package release.
