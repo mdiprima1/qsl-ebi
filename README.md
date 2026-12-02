@@ -6,20 +6,20 @@
 
 **This repository holds only the client-facing tools and the strategies given to students.** It is a source of truth, not an app, and nothing else belongs here.
 
-**Course content does not live here.** It lives in **`qsl-product/EBI Coursecontent/`**, which is private — so units, slides, narration, decks and drafts are not visible while they are being made. This repository is public, and everything pushed to it is visible immediately: correct for a strategy package a student is meant to fetch and verify, and wrong for a unit in progress.
+**Course content does not live here.** It lives in **`qsl-hq/course/`**, which is private — so units, slides, narration, decks and drafts are not visible while they are being made. This repository is public, and everything pushed to it is visible immediately: correct for a strategy package a student is meant to fetch and verify, and wrong for a unit in progress.
 
 | Zone | Status |
 |---|---|
 | **`strategies/`** | **The purpose of this repository.** Every strategy taught in the course, as a fixed, versioned, checksummed package delivered byte-for-byte — never generated, retyped, or altered between here and the student's clipboard. Governed by `PACKAGE-SPEC.md`. |
 | **Client-facing research tools** | Belong here too, for the same reason: they are a thing the student receives and runs. Delivery mechanism not yet fixed. |
-| **`modules/`, `workshop/`** | **Superseded as the content home** (2026-07-27). `modules/` was never populated; `workshop/` holds earlier material now treated as reference. **Do not add new course content here** — it goes to `qsl-product/EBI Coursecontent/`. |
+| **`modules/`, `workshop/`** | **Superseded as the content home** (2026-07-27). `modules/` was never populated; `workshop/` holds earlier material now treated as reference. **Do not add new course content here** — it goes to `qsl-hq/course/`. |
 
 ## Canonical sources (live in qsl-hq — referenced here, never copied)
 
 The course's defining documents live in the **qsl-hq** hub and are the single source of truth — do not copy them here, link to them:
 
-- **Syllabus:** the course syllabus is kept in QSL's Course Builder. `qsl-hq/strategy/WHERE-WE-ARE.md` names the syllabus of record.
-- **The QSL Strategy Validation Process:** `qsl-hq/QSL VAL/` — start at `VALIDATION-SYSTEM-OVERVIEW.md` (four levels, thirteen tests) and `QSL VAL-Mission.md`.
+- **Syllabus:** the course syllabus of record is `qsl-hq/course/syllabus/SYLLABUS.md`. `qsl-hq/company/where-we-are.md` states the current goal.
+- **The QSL Strategy Validation Process:** `qsl-hq/rules/research/validation/` — start at `VALIDATION-SYSTEM-OVERVIEW.md` (four levels, thirteen tests) and `QSL VAL-Mission.md`.
 
 When a module here *teaches* the syllabus or the validation process, it is a beginner-facing translation of these documents (per the QSL rule that public text translates the standard rather than copying its vocabulary) — the definitions stay canonical in qsl-hq.
 
@@ -39,8 +39,8 @@ See **[STRATEGIES.md](STRATEGIES.md)** for the live catalog. Currently:
 | ID | Name | Version | Status |
 |---|---|---|---|
 | `BEN-SPY` | SPY Buy and Hold Benchmark | 1.3.0 | Live |
-| `BEN-6040` | 60/40 Benchmark | — | Planned (course Unit 5) |
-| `S-DM1` | Dual Momentum V1 | — | Planned (course Unit 9) |
+| `BEN-6040` | 60/40 Benchmark | — | Planned (module Buy-and-Hold and Asset Allocation) |
+| `S-DM1` | Dual Momentum V1 | — | Planned (module Momentum and Rotation) |
 
 ## Naming convention
 
